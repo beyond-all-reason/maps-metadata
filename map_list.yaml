@@ -2963,6 +2963,170 @@
     - hills
     - grassy
     - island
+8Z956dPQE1oY6jE9Sqoc:
+  author: Cinnamon18
+  backgroundImage:
+    - downloadURL: https://firebasestorage.googleapis.com/v0/b/rowy-1f075.appspot.com/o/maps%2F8Z956dPQE1oY6jE9Sqoc%2FbackgroundImage%2FJQUcUr2QwL8HP2nH3McU-Mare_Oblivionis_ingame2.png?alt=media&token=b01a874d-952b-4b51-919c-de1ea93aa0b8
+      lastModifiedTS: 1796032858215
+      name: Mare_Oblivionis_ingame2.png
+      ref: maps/8Z956dPQE1oY6jE9Sqoc/backgroundImage/JQUcUr2QwL8HP2nH3McU-Mare_Oblivionis_ingame2.png
+      type: image/png
+  certified: true
+  description: Forget your longing. Forget your fear of death. Conquer the battlefield, and so conquer yourself. On the
+    far side of a tidally locked moon lies the Sea of Forgetfulness.
+  displayName: Mare Oblivionis
+  gameType:
+    - team
+    - pve
+  inGameShots:
+    - downloadURL: https://firebasestorage.googleapis.com/v0/b/rowy-1f075.appspot.com/o/maps%2F8Z956dPQE1oY6jE9Sqoc%2FinGameShots%2FRsRPawkIZyJ4Z4QHwFLe-Mare_Oblivionis_ingame2.png?alt=media&token=1d2289c7-a56d-439c-8417-beb3263f0122
+      lastModifiedTS: 1796032858215
+      name: Mare_Oblivionis_ingame2.png
+      ref: maps/8Z956dPQE1oY6jE9Sqoc/inGameShots/RsRPawkIZyJ4Z4QHwFLe-Mare_Oblivionis_ingame2.png
+      type: image/png
+    - downloadURL: https://firebasestorage.googleapis.com/v0/b/rowy-1f075.appspot.com/o/maps%2F8Z956dPQE1oY6jE9Sqoc%2FinGameShots%2FEEi7dwrR81EJuJaZ68V3-Mare_Oblivionis_Background.png?alt=media&token=207adc5d-2469-445d-b6cd-54cc3fc523af
+      lastModifiedTS: 1796032842324
+      name: Mare_Oblivionis_Background.png
+      ref: maps/8Z956dPQE1oY6jE9Sqoc/inGameShots/EEi7dwrR81EJuJaZ68V3-Mare_Oblivionis_Background.png
+      type: image/png
+    - downloadURL: https://firebasestorage.googleapis.com/v0/b/rowy-1f075.appspot.com/o/maps%2F8Z956dPQE1oY6jE9Sqoc%2FinGameShots%2FDZHVzB4L2Ac3tTZjcc9R-Mare_Oblivionis_ingame1.png?alt=media&token=7ee2388c-9b1e-4b21-839a-2e8659207aa9
+      lastModifiedTS: 1796032852760
+      name: Mare_Oblivionis_ingame1.png
+      ref: maps/8Z956dPQE1oY6jE9Sqoc/inGameShots/DZHVzB4L2Ac3tTZjcc9R-Mare_Oblivionis_ingame1.png
+      type: image/png
+  inPool: true
+  minPlayerCount: 2
+  perspectiveShot:
+    - downloadURL: https://firebasestorage.googleapis.com/v0/b/rowy-1f075.appspot.com/o/maps%2F8Z956dPQE1oY6jE9Sqoc%2FperspectiveShot%2F3VY2ohVuJNmtF5V6Dw1z-Mare_Oblivionis_perspectiveShot.png?alt=media&token=f3177cc1-3175-4c9e-93d2-4a96a2b1d790
+      lastModifiedTS: 1796032836841
+      name: Mare_Oblivionis_perspectiveShot.png
+      ref: maps/8Z956dPQE1oY6jE9Sqoc/perspectiveShot/3VY2ohVuJNmtF5V6Dw1z-Mare_Oblivionis_perspectiveShot.png
+      type: image/png
+  photo:
+    - downloadURL: https://firebasestorage.googleapis.com/v0/b/rowy-1f075.appspot.com/o/maps%2F8Z956dPQE1oY6jE9Sqoc%2Fphoto%2F0mLVhIOozBKOYGaFOSZ1-MareOblivionis_photo_ingame.jpg?alt=media&token=bdf4122f-94fa-49ea-9a98-1b81a0949835
+      lastModifiedTS: 1796032847112
+      name: MareOblivionis_photo_ingame.jpg
+      ref: maps/8Z956dPQE1oY6jE9Sqoc/photo/0mLVhIOozBKOYGaFOSZ1-MareOblivionis_photo_ingame.jpg
+      type: image/jpeg
+  playerCount: 16
+  springName: Mare Oblivionis 1.0.0
+  startPos:
+    positions:
+      P1:
+        x: 6118
+        y: 415
+      P10:
+        x: 6366
+        y: 10013
+      P11:
+        x: 7301
+        y: 9656
+      P12:
+        x: 9134
+        y: 10003
+      P13:
+        x: 8197
+        y: 8550
+      P14:
+        x: 9021
+        y: 6601
+      P15:
+        x: 9702
+        y: 5350
+      P16:
+        x: 9782
+        y: 4073
+      P2:
+        x: 4983
+        y: 379
+      P3:
+        x: 3169
+        y: 1423
+      P4:
+        x: 531
+        y: 579
+      P5:
+        x: 2017
+        y: 1865
+      P6:
+        x: 637
+        y: 3103
+      P7:
+        x: 238
+        y: 3940
+      P8:
+        x: 1533
+        y: 4548
+      P9:
+        x: 4487
+        y: 9240
+    team:
+      - playersPerTeam: 8
+        sides:
+          - starts:
+              - spawnPoint: P1
+              - spawnPoint: P2
+              - spawnPoint: P3
+              - spawnPoint: P4
+              - spawnPoint: P5
+              - spawnPoint: P6
+              - spawnPoint: P7
+              - spawnPoint: P8
+          - starts:
+              - spawnPoint: P9
+              - spawnPoint: P10
+              - spawnPoint: P11
+              - spawnPoint: P12
+              - spawnPoint: P13
+              - spawnPoint: P14
+              - spawnPoint: P15
+              - spawnPoint: P16
+        teamCount: 2
+  startPosActive: true
+  startboxesSet:
+    6g1K2KxvLiv7st8Hls1c:
+      maxPlayersPerStartbox: 8
+      startboxes:
+        - poly:
+            - x: 0
+              y: 0
+            - x: 127
+              y: 0
+            - x: 127
+              y: 14
+            - x: 66
+              y: 14
+            - x: 66
+              y: 43
+            - x: 40
+              y: 43
+            - x: 40
+              y: 95
+            - x: 0
+              y: 95
+        - poly:
+            - x: 200
+              y: 200
+            - x: 83
+              y: 200
+            - x: 83
+              y: 173
+            - x: 157
+              y: 173
+            - x: 157
+              y: 122
+            - x: 160
+              y: 122
+            - x: 160
+              y: 76
+            - x: 200
+              y: 76
+  teamCount: 2
+  terrain:
+    - hills
+    - chokepoints
+    - space
+  title: The Sea of Forgetfulness
 9Z3VnJ2cFcGhcaq6z1bJ:
   author: Johannes
   backgroundImage:
